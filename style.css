@@ -1,0 +1,117 @@
+body{
+    text-align: center;
+    background-image: url("./assets/silhouette-illustration-of-friends-sitting-together-and-laughing-for-international-friendship-day-vector.jpg");
+    background-size: cover;
+}
+
+.Name{
+    padding: 10px 50px 10px 30px;
+    margin: 20px;
+    background-image: url("./assets/istockphoto-1262691718-612x612.jpg");
+}
+
+#checkBtnId{
+     padding: 20px 80px 40px 80px;
+    margin: 70px;
+    background-image: url("./assets/istockphoto-1262691718-612x612.jpg");
+     background-size: cover;
+
+}
+
+
+#scoreId{
+    padding: 20px 80px 40px 80px;
+    margin: 70px;
+    
+}
+ynameId{
+background-image: url("./assets/male-hand-ready-handshake-isolated-white-background-man-inviting-by-open-palm-greeting-concept_116547-10703.avif");
+background-size: cover;
+}
+unameId{
+background-image: url("");
+background-size: cover;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body{
+    background-color: #b69c0cc8;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.main{
+    display: flex;
+    justify-content: space-around;
+}
+h1{
+    font-size: 40px;
+}
+p{
+    font-size: 18px;
+}
+label{
+    display: block;}
+button{
+  padding: 12px 25px;
+  font-size: 18px;
+  background-color: #D6E008
+;
+  border: none;
+  border-radius: 30px;
+  color: #000000
+;}
+p,h1,p,label,input{
+    margin-bottom: 40px;
+}
+input{
+    padding: 12px 25px;  background-color: #D6E008
+;
+  border: none;
+  border-radius: 30px;
+  color: #000000
+;
+}
+button:hover{
+    background-color: #868D13
+;
+  } */
